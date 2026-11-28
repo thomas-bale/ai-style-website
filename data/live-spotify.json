@@ -1,17 +1,17 @@
 {
   "user": "trvbale",
-  "fetchedAt": "2026-11-28T17:52:50.177Z",
+  "fetchedAt": "2026-11-28T23:09:49.128Z",
   "current": {
-    "name": "bipolar",
-    "artist": ".diedlonely",
-    "album": "bipolar",
-    "url": "https://www.last.fm/music/.diedlonely/_/bipolar",
-    "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/d1c21946bb9e66399c971e95d055fed8.jpg",
+    "name": "Ideal and the Real - end version",
+    "artist": "Atlus Sound Team",
+    "album": "Persona 5 Royal: Original Soundtrack",
+    "url": "https://www.last.fm/music/Atlus+Sound+Team/_/Ideal+and+the+Real+-+end+version",
+    "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/8125e216d41a0b37d204b1dead46853b.jpg",
     "isNowPlaying": false,
-    "playedAt": "28 Nov 2026, 12:16"
+    "playedAt": "28 Nov 2026, 12:18"
   },
   "weeklyStats": {
-    "totalScrobbles": 172
+    "totalScrobbles": 173
   },
   "topArtists": [
     {
@@ -27,5 +27,5 @@
       "playCount": "8"
     }
   ],
-  "totalScrobbles": "3372"
+  "totalScrobbles": "3373"
 }
