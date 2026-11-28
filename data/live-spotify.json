@@ -1,17 +1,17 @@
 {
   "user": "trvbale",
-  "fetchedAt": "2026-11-28T09:38:29.429Z",
+  "fetchedAt": "2026-11-28T17:52:50.177Z",
   "current": {
-    "name": "Keep Your Faith",
-    "artist": "Atlus Sound Team",
-    "album": "Persona 5 Royal: Original Soundtrack",
-    "url": "https://www.last.fm/music/Atlus+Sound+Team/_/Keep+Your+Faith",
-    "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/8125e216d41a0b37d204b1dead46853b.jpg",
+    "name": "bipolar",
+    "artist": ".diedlonely",
+    "album": "bipolar",
+    "url": "https://www.last.fm/music/.diedlonely/_/bipolar",
+    "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/d1c21946bb9e66399c971e95d055fed8.jpg",
     "isNowPlaying": false,
-    "playedAt": "27 Nov 2026, 16:27"
+    "playedAt": "28 Nov 2026, 12:16"
   },
   "weeklyStats": {
-    "totalScrobbles": 165
+    "totalScrobbles": 172
   },
   "topArtists": [
     {
@@ -27,5 +27,5 @@
       "playCount": "8"
     }
   ],
-  "totalScrobbles": "3365"
+  "totalScrobbles": "3372"
 }
