@@ -1,17 +1,17 @@
 {
   "user": "trvbale",
-  "fetchedAt": "2026-11-29T04:48:16.766Z",
+  "fetchedAt": "2026-11-29T14:48:26.262Z",
   "current": {
-    "name": "Ideal and the Real - end version",
-    "artist": "Atlus Sound Team",
-    "album": "Persona 5 Royal: Original Soundtrack",
-    "url": "https://www.last.fm/music/Atlus+Sound+Team/_/Ideal+and+the+Real+-+end+version",
-    "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/8125e216d41a0b37d204b1dead46853b.jpg",
+    "name": "一翦梅",
+    "artist": "Fei Yu-Ching",
+    "album": "天之大",
+    "url": "https://www.last.fm/music/Fei+Yu-Ching/_/%E4%B8%80%E7%BF%A6%E6%A2%85",
+    "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/e74510b8b3ecaf0f95d0c80f159a5f45.jpg",
     "isNowPlaying": false,
-    "playedAt": "28 Nov 2026, 12:18"
+    "playedAt": "29 Nov 2026, 11:55"
   },
   "weeklyStats": {
-    "totalScrobbles": 173
+    "totalScrobbles": 187
   },
   "topArtists": [
     {
@@ -20,12 +20,12 @@
     },
     {
       "name": "Fei Yu-Ching",
-      "playCount": "11"
+      "playCount": "12"
     },
     {
       "name": "Gabriels",
       "playCount": "8"
     }
   ],
-  "totalScrobbles": "3373"
+  "totalScrobbles": "3387"
 }
