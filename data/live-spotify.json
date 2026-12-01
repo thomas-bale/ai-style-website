@@ -1,6 +1,6 @@
 {
   "user": "trvbale",
-  "fetchedAt": "2026-11-30T17:54:22.447Z",
+  "fetchedAt": "2026-12-01T08:13:55.670Z",
   "current": {
     "name": "一翦梅",
     "artist": "Fei Yu-Ching",
@@ -11,7 +11,7 @@
     "playedAt": "29 Nov 2026, 11:55"
   },
   "weeklyStats": {
-    "totalScrobbles": 187
+    "totalScrobbles": 138
   },
   "topArtists": [
     {
@@ -20,11 +20,11 @@
     },
     {
       "name": "Fei Yu-Ching",
-      "playCount": "12"
+      "playCount": "10"
     },
     {
-      "name": "Gabriels",
-      "playCount": "8"
+      "name": "Flight of the Conchords",
+      "playCount": "6"
     }
   ],
   "totalScrobbles": "3387"
