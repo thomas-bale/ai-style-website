@@ -1,31 +1,3 @@
 {
-  "user": "trvbale",
-  "fetchedAt": "2026-12-01T08:13:55.670Z",
-  "current": {
-    "name": "一翦梅",
-    "artist": "Fei Yu-Ching",
-    "album": "天之大",
-    "url": "https://www.last.fm/music/Fei+Yu-Ching/_/%E4%B8%80%E7%BF%A6%E6%A2%85",
-    "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/e74510b8b3ecaf0f95d0c80f159a5f45.jpg",
-    "isNowPlaying": false,
-    "playedAt": "29 Nov 2026, 11:55"
-  },
-  "weeklyStats": {
-    "totalScrobbles": 138
-  },
-  "topArtists": [
-    {
-      "name": "Cigarettes After Sex",
-      "playCount": "12"
-    },
-    {
-      "name": "Fei Yu-Ching",
-      "playCount": "10"
-    },
-    {
-      "name": "Flight of the Conchords",
-      "playCount": "6"
-    }
-  ],
-  "totalScrobbles": "3387"
+  "error": "Last.fm 403"
 }
