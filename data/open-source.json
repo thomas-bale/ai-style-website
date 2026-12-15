@@ -60,37 +60,37 @@
       {
         "n": 377,
         "title": "feat: implement graph diff, 3-way merge, and auto-merge (#348-PR2-8)",
-        "state": "OPEN",
+        "state": "CLOSED",
         "date": "2026-06-04"
       },
       {
         "n": 376,
         "title": "feat: add zero graph diff command (#348-PR2)",
-        "state": "OPEN",
+        "state": "CLOSED",
         "date": "2026-06-04"
       },
       {
         "n": 372,
         "title": "Restrict char `\\xNN` to ASCII range (B6)",
-        "state": "OPEN",
+        "state": "CLOSED",
         "date": "2026-06-04"
       },
       {
         "n": 371,
         "title": "Reject unknown escapes in string literals (A2/A3/B8)",
-        "state": "OPEN",
+        "state": "CLOSED",
         "date": "2026-06-04"
       },
       {
         "n": 370,
         "title": "Accept underscores in float literals (B5)",
-        "state": "OPEN",
+        "state": "CLOSED",
         "date": "2026-06-04"
       },
       {
         "n": 366,
         "title": "Make lowering BLD004 diagnostics target-aware",
-        "state": "OPEN",
+        "state": "CLOSED",
         "date": "2026-06-04"
       }
     ]
