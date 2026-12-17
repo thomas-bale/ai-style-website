@@ -3,15 +3,15 @@
   "profileUrl": "https://www.chess.com/member/reewyyn",
   "avatar": "https://images.chesscomfiles.com/uploads/v1/user/564414754.03dc917d.200x200o.4d98d2cf32a1.jpg",
   "country": "GB",
-  "fetchedAt": "2026-12-17T14:49:40.135Z",
+  "fetchedAt": "2026-12-17T20:11:15.297Z",
   "rapid": {
-    "rating": 1201,
+    "rating": 1185,
     "best": 1531,
     "bestDate": 1786801645,
     "wins": 206,
-    "losses": 233,
+    "losses": 235,
     "draws": 22,
-    "lastGameDate": 1797500795
+    "lastGameDate": 1797527367
   },
   "blitz": {
     "rating": 1227,
