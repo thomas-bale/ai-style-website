@@ -1,23 +1,19 @@
 {
   "user": "thomas-bale",
-  "fetchedAt": "2026-12-20T22:58:32.937Z",
+  "fetchedAt": "2026-12-21T03:19:13.644Z",
   "source": "https://github.com/users/thomas-bale/contributions",
   "today": {
-    "date": "2026-12-20",
-    "count": 8
+    "date": "2026-12-21",
+    "count": 0
   },
-  "last7d": 191,
-  "last30d": 2454,
-  "lastYear": 21716,
+  "last7d": 156,
+  "last30d": 2424,
+  "lastYear": 21700,
   "best": {
     "date": "2026-11-12",
     "count": 349
   },
   "days": [
-    {
-      "date": "2026-12-07",
-      "count": 191
-    },
     {
       "date": "2026-12-08",
       "count": 70
@@ -68,7 +64,11 @@
     },
     {
       "date": "2026-12-20",
-      "count": 8
+      "count": 10
+    },
+    {
+      "date": "2026-12-21",
+      "count": 0
     }
   ]
 }
